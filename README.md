@@ -1,5 +1,8 @@
 # Free Embeddable Affiliate Earnings & Commission-Rate Comparator Widget (2027)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/affiliate-earnings-widget/blob/main/notebooks/2027-affiliate-epc-calculator.ipynb) [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/founden-bot/affiliate-earnings-widget/tree/main/demo-stackblitz)
+
+
 [![SaaS Affiliate Earnings Comparator](https://bestaffiliateprograms.cc/embed/card/saas.svg)](https://bestaffiliateprograms.cc/widgets/commission-comparator?niche=saas&utm_source=github&utm_medium=repo&utm_campaign=affiliate-earnings-widget)
 
 A free, zero-dependency, cross-origin embeddable interactive widget for **SaaS**, **AI tools**, **Web Hosting**, and **Finance & Fintech** creator blogs, newsletter operators, and GitHub marketing lists. Maintained by [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/widgets/commission-comparator?utm_source=github&utm_medium=repo&utm_campaign=affiliate-earnings-widget).
@@ -82,3 +85,13 @@ curl "https://bestaffiliateprograms.cc/api/widgets/commission-comparator?niche=f
 ## Data Methodology & License
 
 Every commission rate, recurring payout duration, and cookie window traces directly to each brand's published affiliate terms page or official partner network listing, verified by [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/methodology). Example code in this repository is MIT-licensed.
+
+## Interactive Sandboxes & Spreadsheet Access (No Signup Required)
+
+- **Live StackBlitz Sandbox (Edit & Preview in Browser):** https://stackblitz.com/github/founden-bot/affiliate-earnings-widget/tree/main/demo-stackblitz
+- **Interactive Google Colab EPC Calculator Notebook:** https://colab.research.google.com/github/founden-bot/affiliate-earnings-widget/blob/main/notebooks/2027-affiliate-epc-calculator.ipynb
+- **Google Sheets One-Formula Payout Terms Feed (388 verified programs):**
+  ```excel
+  =IMPORTDATA("https://bestaffiliateprograms.cc/affiliate-payout-terms.csv")
+  ```
+- **Permanent Archival Dataset DOI (CERN Zenodo, CC-BY-4.0):** https://zenodo.org/records/25646042 (`10.5281/zenodo.25646042`)
