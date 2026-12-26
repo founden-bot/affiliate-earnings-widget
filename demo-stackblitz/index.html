@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2027 Affiliate Earnings &amp; Commission Comparator Widget Sandbox</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 24px; background: #f8fafc; color: #0f172a; }
+    .wrap { max-width: 840px; margin: 0 auto; }
+    h1 { font-size: 24px; margin: 0 0 8px; }
+    p.sub { color: #475569; margin: 0 0 20px; line-height: 1.5; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; align-items: center; }
+    select, input, button { font: inherit; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; }
+    button { background: #0f172a; color: #fff; border-color: #0f172a; cursor: pointer; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px; margin-bottom: 24px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 10px; overflow-x: auto; font-size: 13px; }
+    a { color: #0f172a; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>2027 Affiliate Earnings &amp; Commission Comparator Widget</h1>
+    <p class="sub">
+      Edit the attributes below to preview live embeds for WordPress, Ghost, Webflow, Next.js, or newsletters.
+      Backed by 6,860+ verified programs from <a href="https://bestaffiliateprograms.cc/widgets/commission-comparator?utm_source=stackblitz&utm_medium=sandbox&utm_campaign=2027-widget" target="_blank" rel="noopener">BestAffiliatePrograms.cc</a>.
+    </p>
+
+    <div class="controls">
+      <label>Niche:
+        <select id="niche">
+          <option value="saas" selected>SaaS &amp; Newsletter Tools</option>
+          <option value="ai-tools">AI Tools</option>
+          <option value="hosting">Web Hosting</option>
+          <option value="finance">Finance &amp; Fintech</option>
+          <option value="all">All Niches</option>
+        </select>
+      </label>
+      <label>Monthly visits:
+        <input id="traffic" type="number" value="25000" min="500" step="5000" />
+      </label>
+      <label>Theme:
+        <select id="theme">
+          <option value="light" selected>Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </label>
+      <button id="reload">Reload Widget</button>
+    </div>
+
+    <div class="card" id="mount-wrap">
+      <div
+        data-bap-widget="commission-comparator"
+        data-niche="saas"
+        data-traffic="25000"
+        data-limit="6"
+        data-theme="light"
+      ></div>
+    </div>
+
+    <h2>Copy-Paste Embed Snippet</h2>
+    <pre id="snippet"></pre>
+
+    <h2>Zero-JS Newsletter &amp; Markdown SVG Card</h2>
+    <p class="sub">Works directly inside Substack, Beehiiv, Ghost newsletters, and GitHub READMEs:</p>
+    <div class="card">
+      <a href="https://bestaffiliateprograms.cc/widgets/commission-comparator?utm_source=stackblitz&utm_medium=sandbox&utm_campaign=2027-widget" target="_blank" rel="noopener">
+        <img id="svg-card" src="https://bestaffiliateprograms.cc/embed/card/saas.svg" alt="2027 Affiliate Commission Comparator Card" style="width:100%;height:auto;border-radius:10px;" />
+      </a>
+    </div>
+  </div>
+
+  <script async src="https://bestaffiliateprograms.cc/embed/widget.js"></script>
+  <script>
+    function renderSnippet() {
+      var n = document.getElementById("niche").value;
+      var t = document.getElementById("traffic").value || "25000";
+      var th = document.getElementById("theme").value;
+      var code = '<div\n  data-bap-widget="commission-comparator"\n  data-niche="' + n + '"\n  data-traffic="' + t + '"\n  data-limit="6"\n  data-theme="' + th + '"\n></div>\n<script async src="https://bestaffiliateprograms.cc/embed/widget.js"><\/script>';
+      document.getElementById("snippet").textContent = code;
+      var svgNiche = n === "all" ? "saas" : n;
+      document.getElementById("svg-card").src = "https://bestaffiliateprograms.cc/embed/card/" + svgNiche + ".svg";
+    }
+    document.getElementById("reload").addEventListener("click", function () {
+      renderSnippet();
+      var n = document.getElementById("niche").value;
+      var t = document.getElementById("traffic").value || "25000";
+      var th = document.getElementById("theme").value;
+      var wrap = document.getElementById("mount-wrap");
+      wrap.innerHTML = '<div data-bap-widget="commission-comparator" data-niche="' + n + '" data-traffic="' + t + '" data-limit="6" data-theme="' + th + '"></div>';
+      var s = document.createElement("script");
+      s.src = "https://bestaffiliateprograms.cc/embed/widget.js?r=" + Date.now();
+      document.body.appendChild(s);
+    });
+    renderSnippet();
+  </script>
+</body>
+</html>
