@@ -1,0 +1,11 @@
+{
+  "name": "affiliate-earnings-comparator-demo",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Live interactive sandbox for the Free Embeddable 2027 Affiliate Earnings & Commission Comparator Widget by BestAffiliatePrograms.cc",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "dependencies": {}
+}
