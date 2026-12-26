@@ -1,2 +1,84 @@
-# affiliate-earnings-widget
-Free-to-embed interactive Niche Affiliate Earnings &amp; Commission-Rate Comparator widget for SaaS, AI tools, web hosting, and finance creator blogs, newsletters, and GitHub lists (by BestAffiliatePrograms.cc).
+# Free Embeddable Affiliate Earnings & Commission-Rate Comparator Widget (2027)
+
+[![SaaS Affiliate Earnings Comparator](https://bestaffiliateprograms.cc/embed/card/saas.svg)](https://bestaffiliateprograms.cc/widgets/commission-comparator?niche=saas&utm_source=github&utm_medium=repo&utm_campaign=affiliate-earnings-widget)
+
+A free, zero-dependency, cross-origin embeddable interactive widget for **SaaS**, **AI tools**, **Web Hosting**, and **Finance & Fintech** creator blogs, newsletter operators, and GitHub marketing lists. Maintained by [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/widgets/commission-comparator?utm_source=github&utm_medium=repo&utm_campaign=affiliate-earnings-widget).
+
+Readers enter their monthly visits (plus optional CTR and conversion assumptions) and compare **live modelled 12-month earnings, effective EPC, commission rates, and cookie windows** across **36 verified active affiliate programs** backed by real 2027 industry medians.
+
+- **Interactive Builder & Live Configurator:** https://bestaffiliateprograms.cc/widgets/commission-comparator
+- **Zero API Key / Free Forever:** No account, no signup, no rate cap on embeds
+- **Mobile & Sidebar Safe:** Adapts cleanly down to 320px viewports with zero horizontal scroll
+- **Auto-Resizing:** `widget.js` listens to `ResizeObserver` `postMessage` height updates
+- **Themes:** Light and Dark modes (`data-theme="light"` or `data-theme="dark"`)
+- **4 Creator Niches:** `saas`, `ai-tools`, `hosting`, `finance`, plus `all`
+
+## 1. Two-Line Auto-Resizing Blog Embed (WordPress, Ghost, Webflow, Static HTML)
+
+Paste into a WordPress Custom HTML block, Ghost HTML card, Webflow Embed, or any HTML page:
+
+```html
+<div
+  data-bap-widget="commission-comparator"
+  data-niche="saas"
+  data-traffic="25000"
+  data-limit="6"
+  data-theme="light"
+></div>
+<script async src="https://bestaffiliateprograms.cc/embed/widget.js"></script>
+```
+
+### Configuration Attributes
+
+| Attribute | Values | Default |
+| --- | --- | --- |
+| `data-niche` | `saas`, `ai-tools`, `hosting`, `finance`, `all` | `saas` |
+| `data-traffic` | Monthly visits (`500` to `5000000`) | `25000` |
+| `data-limit` | Number of programs (`3` to `12`) | `6` |
+| `data-theme` | `light`, `dark` | `light` |
+| `data-compact` | `0` (article width) or `1` (sidebar / narrow column) | `0` |
+| `data-sort` | `earnings12m` or `epc` | `earnings12m` |
+
+## 2. Plain HTML Iframe (CMSes Without Custom Scripts)
+
+```html
+<iframe
+  src="https://bestaffiliateprograms.cc/embed/commission-comparator?niche=ai-tools&traffic=25000&limit=6"
+  title="Niche Affiliate Earnings & Commission-Rate Comparator"
+  width="100%"
+  height="832"
+  loading="lazy"
+  style="border:0;border-radius:12px;max-width:780px;display:block;"
+></iframe>
+```
+
+## 3. Newsletter & GitHub Markdown Embeds (Live Auto-Updating SVG Cards)
+
+Email clients (beehiiv, Substack, Kit) and GitHub Markdown strip `<iframe>` tags. Use the live auto-updating SVG cards instead:
+
+| Niche | Live SVG Card | Markdown Snippet |
+| --- | --- | --- |
+| **SaaS & Newsletters** | `https://bestaffiliateprograms.cc/embed/card/saas.svg` | `[![SaaS Affiliate Comparator](https://bestaffiliateprograms.cc/embed/card/saas.svg)](https://bestaffiliateprograms.cc/widgets/commission-comparator?niche=saas)` |
+| **AI Tools** | `https://bestaffiliateprograms.cc/embed/card/ai-tools.svg` | `[![AI Tools Affiliate Comparator](https://bestaffiliateprograms.cc/embed/card/ai-tools.svg)](https://bestaffiliateprograms.cc/widgets/commission-comparator?niche=ai-tools)` |
+| **Web Hosting** | `https://bestaffiliateprograms.cc/embed/card/hosting.svg` | `[![Hosting Affiliate Comparator](https://bestaffiliateprograms.cc/embed/card/hosting.svg)](https://bestaffiliateprograms.cc/widgets/commission-comparator?niche=hosting)` |
+| **Finance & Fintech** | `https://bestaffiliateprograms.cc/embed/card/finance.svg` | `[![Finance Affiliate Comparator](https://bestaffiliateprograms.cc/embed/card/finance.svg)](https://bestaffiliateprograms.cc/widgets/commission-comparator?niche=finance)` |
+
+## 4. Keyless CORS JSON API
+
+Build custom comparison tables, Notion embeds, or developer dashboards directly from the live JSON endpoint:
+
+```bash
+curl "https://bestaffiliateprograms.cc/api/widgets/commission-comparator?niche=finance&traffic=25000&limit=6"
+```
+
+## Examples in This Repository
+
+- [examples/blog-embed.html](examples/blog-embed.html): Minimal WordPress/Ghost/static HTML drop-in
+- [examples/dark-finance-embed.html](examples/dark-finance-embed.html): Dark-mode Finance & Fintech comparator
+- [examples/react-nextjs.tsx](examples/react-nextjs.tsx): Reusable React / Next.js client component
+- [examples/newsletter-markdown.md](examples/newsletter-markdown.md): Copy-paste Markdown + live SVG card for beehiiv, Substack, Kit, and GitHub lists
+- [examples/api-fetch.mjs](examples/api-fetch.mjs): Node.js script querying the keyless CORS JSON endpoint
+
+## Data Methodology & License
+
+Every commission rate, recurring payout duration, and cookie window traces directly to each brand's published affiliate terms page or official partner network listing, verified by [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/methodology). Example code in this repository is MIT-licensed.
