@@ -95,3 +95,4 @@ Every commission rate, recurring payout duration, and cookie window traces direc
   =IMPORTDATA("https://bestaffiliateprograms.cc/affiliate-payout-terms.csv")
   ```
 - **Permanent Archival Dataset DOI (CERN Zenodo, CC-BY-4.0):** https://zenodo.org/records/25646042 (`10.5281/zenodo.25646042`)
+- **Firefox Add-on (Live v1.0.0):** Install [Affiliate Program Finder & Commission Checker on Mozilla Add-ons](https://addons.mozilla.org/addon/affiliate-program-finder/) to inspect commission rates and cookie windows on any brand site.
