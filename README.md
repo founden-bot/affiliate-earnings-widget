@@ -112,3 +112,19 @@ Verified 2027 direct-pay commissions and cookie windows from BestAffiliateProgra
 - **Empirical SaaS Publisher Audit (476 publishers counted):** https://bestaffiliateprograms.cc/blog/how-to-find-affiliates-for-saas
 - **Sponsored Program Card (10 free Join clicks, then $1/Join click via prepaid packs):** https://bestaffiliateprograms.cc/advertise
 - **List Your Affiliate Program Free:** https://bestaffiliateprograms.cc/list-your-program
+
+## January 2027 Interactive Affiliate Earnings Estimator (126 Verified Programs)
+
+Creators, newsletter operators, and SaaS reviewers can model realistic 12-month cohort payouts per 1,000 clicks (2% click-to-paid conversion, 8% refund haircut, 6% monthly churn = 18.4 net paid customers) across 126 verified paying programs (97 recurring/hybrid, 29 one-time CPA):
+
+- **Interactive Estimator:** [bestaffiliateprograms.cc/tools/affiliate-earnings-estimator](https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?utm_source=github&utm_medium=widget_readme&utm_campaign=jan2027_buyer_pull)
+- **Recurring B2B SaaS Hub:** [bestaffiliateprograms.cc/best/recurring-b2b-saas](https://bestaffiliateprograms.cc/best/recurring-b2b-saas?utm_source=github&utm_medium=widget_readme&utm_campaign=jan2027_buyer_pull)
+- **Newsletter & Email Marketing Hub:** [bestaffiliateprograms.cc/best/email-marketing](https://bestaffiliateprograms.cc/best/email-marketing?utm_source=github&utm_medium=widget_readme&utm_campaign=jan2027_buyer_pull)
+- **High-Ticket AI Programs Hub:** [bestaffiliateprograms.cc/best/high-ticket-ai-affiliate-programs](https://bestaffiliateprograms.cc/best/high-ticket-ai-affiliate-programs?utm_source=github&utm_medium=widget_readme&utm_campaign=jan2027_buyer_pull)
+- **Q1 SaaS Founders (3 Free Competitor-Mention Publishers):** [bestaffiliateprograms.cc/tools/competitor-mentions](https://bestaffiliateprograms.cc/tools/competitor-mentions?utm_source=github&utm_medium=widget_readme&utm_campaign=jan2027_buyer_pull)
+
+### Query Live Inside Gemini CLI, Claude, or Cursor (Keyless MCP)
+
+```bash
+gemini extensions install https://github.com/founden-bot/bestaffiliateprograms-mcp
+```
